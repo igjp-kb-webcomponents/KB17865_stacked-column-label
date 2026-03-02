@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="shortcut icon" href="wc.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ignite UI for WebComponents App</title>
+</head>
+
+<body class="ig-typography ig-scroll">
+  <div style="display: flex; flex-direction: column; gap: 24px">
+    <igc-data-chart id="stackedColumnChart" width="800px" height="500px">
+      <igc-category-x-axis id="xAxis" name="xAxis" label="Label" gap=".5"></igc-category-x-axis>
+      <igc-numeric-y-axis id="yAxis" name="yAxis" minimum-value="0" maximum-value="200">
+      </igc-numeric-y-axis>
+      <igc-stacked-column-series name="series1" x-axis-name="xAxis" y-axis-name="yAxis">
+        <igc-stacked-fragment-series id="value1Series" name="value1Series" title="Value1" value-member-path="Value1">
+        </igc-stacked-fragment-series>
+        <igc-stacked-fragment-series id="value2Series" name="value2Series" title="Value2" value-member-path="Value2">
+        </igc-stacked-fragment-series>
+        <igc-stacked-fragment-series id="value3Series" name="value3Series" title="Value3" value-member-path="Value3">
+        </igc-stacked-fragment-series>
+        <igc-stacked-fragment-series id="value4Series" name="value4Series" title="Value4" value-member-path="Value4">
+        </igc-stacked-fragment-series>
+        <igc-stacked-fragment-series id="value5Series" name="value5Series" title="Value5" value-member-path="Value5">
+        </igc-stacked-fragment-series>
+      </igc-stacked-column-series>
+    </igc-data-chart>
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>

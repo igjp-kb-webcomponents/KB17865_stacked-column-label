@@ -1,0 +1,21 @@
+{
+  "name": "igc-app",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "~5.8.3",
+    "vite": "^6.3.5"
+  },
+  "dependencies": {
+    "@infragistics/igniteui-webcomponents-charts": "^7.0.0",
+    "@infragistics/igniteui-webcomponents-core": "^7.0.0",
+    "igniteui-webcomponents": "^7.0.0"
+  }
+}
